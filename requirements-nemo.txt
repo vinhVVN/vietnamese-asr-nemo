@@ -1,0 +1,7 @@
+# Install the matching Torch/Torchaudio CUDA wheels first on Linux or WSL2.
+-e .
+torch==2.7.1
+torchaudio==2.7.1
+nemo_toolkit[asr]==2.5.3
+lightning==2.5.3
+tensorboard>=2.16,<3
