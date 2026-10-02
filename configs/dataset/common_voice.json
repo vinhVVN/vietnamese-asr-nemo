@@ -1,0 +1,24 @@
+{
+  "format": "common_voice",
+  "metadata": "data/raw/vi/validated.tsv",
+  "audio_root": "data/raw/vi/clips",
+  "output": "data/prepared",
+  "seed": 41,
+  "fractions": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "provenance": {
+    "source": "Mozilla Common Voice Vietnamese",
+    "release": "Enter downloaded release",
+    "license": "Enter exact downloaded release terms"
+  },
+  "require_speaker": true,
+  "normalization": {
+    "lowercase": true,
+    "punctuation": "space"
+  },
+  "min_seconds": 0.3,
+  "max_seconds": 25
+}
