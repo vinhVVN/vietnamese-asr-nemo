@@ -1,0 +1,23 @@
+{
+  "train": "data/prepared/train.jsonl",
+  "validation": "data/prepared/validation.jsonl",
+  "test": "data/prepared/test.jsonl",
+  "output": "data/augmented",
+  "seed": 41,
+  "conditions": [
+    {
+      "name": "noise10",
+      "snr": 10,
+      "gain_db": -2,
+      "shift_ms": 40
+    },
+    {
+      "name": "speed09",
+      "speed": 0.9
+    },
+    {
+      "name": "speed11",
+      "speed": 1.1
+    }
+  ]
+}
