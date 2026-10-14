@@ -1,0 +1,6 @@
+{
+  "revision": "7ebdb9e88f5cc5271fb88f4d642c82ff9388650e",
+  "family": "phowhisper",
+  "checkpoint": "vinai/PhoWhisper-base",
+  "device": "auto"
+}

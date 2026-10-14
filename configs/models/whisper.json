@@ -1,0 +1,6 @@
+{
+  "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+  "family": "whisper",
+  "checkpoint": "openai/whisper-base",
+  "device": "auto"
+}
