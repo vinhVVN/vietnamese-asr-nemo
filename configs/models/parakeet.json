@@ -1,0 +1,7 @@
+{
+  "revision": "b0493142b49458810324e3db8be9e8e07b4ebc17",
+  "family": "nemo",
+  "checkpoint": "nvidia/parakeet-ctc-0.6b-Vietnamese",
+  "decoder": "ctc",
+  "device": "auto"
+}
