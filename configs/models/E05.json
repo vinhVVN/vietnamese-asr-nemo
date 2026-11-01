@@ -1,0 +1,6 @@
+{
+  "family": "nemo",
+  "checkpoint": "checkpoints/E05/best.nemo",
+  "decoder": "ctc",
+  "device": "auto"
+}

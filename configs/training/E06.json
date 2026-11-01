@@ -1,0 +1,37 @@
+{
+  "revision": "b0493142b49458810324e3db8be9e8e07b4ebc17",
+  "checkpoint": "nvidia/parakeet-ctc-0.6b-Vietnamese",
+  "train": "data/prepared/train.jsonl",
+  "validation": "data/prepared/validation.jsonl",
+  "test": "data/prepared/test.jsonl",
+  "output": "checkpoints/E06",
+  "seed": 41,
+  "loader": {
+    "batch_size": 4,
+    "num_workers": 2,
+    "pin_memory": true
+  },
+  "trainer": {
+    "accelerator": "gpu",
+    "devices": 1,
+    "precision": "bf16-mixed",
+    "max_epochs": 30,
+    "accumulate_grad_batches": 4,
+    "gradient_clip_val": 1,
+    "deterministic": true,
+    "log_every_n_steps": 10
+  },
+  "optim": {
+    "name": "adamw",
+    "lr": 0.00005,
+    "weight_decay": 0.01,
+    "sched": {
+      "name": "CosineAnnealing",
+      "warmup_ratio": 0.1,
+      "min_lr": 0.000001
+    }
+  },
+  "freeze_encoder_layers": "all",
+  "max_unknown_fraction": 0,
+  "patience": 5
+}
