@@ -1,0 +1,39 @@
+{
+  "seed": 41,
+  "batch_size": 1,
+  "warmup": 2,
+  "bootstrap": 1000,
+  "normalization": {
+    "lowercase": true,
+    "punctuation": "space"
+  },
+  "conditions": [
+    {
+      "name": "clean"
+    },
+    {
+      "name": "snr20",
+      "snr": 20
+    },
+    {
+      "name": "snr10",
+      "snr": 10
+    },
+    {
+      "name": "snr5",
+      "snr": 5
+    },
+    {
+      "name": "snr0",
+      "snr": 0
+    },
+    {
+      "name": "speed09",
+      "speed": 0.9
+    },
+    {
+      "name": "speed11",
+      "speed": 1.1
+    }
+  ]
+}

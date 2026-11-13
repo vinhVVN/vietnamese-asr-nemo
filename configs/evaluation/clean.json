@@ -1,0 +1,15 @@
+{
+  "seed": 41,
+  "batch_size": 1,
+  "warmup": 2,
+  "bootstrap": 1000,
+  "normalization": {
+    "lowercase": true,
+    "punctuation": "space"
+  },
+  "conditions": [
+    {
+      "name": "clean"
+    }
+  ]
+}
