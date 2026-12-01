@@ -1,0 +1,12 @@
+{
+  "training": "configs/training/E05.json",
+  "augmentation": "configs/augmentation/train.json",
+  "evaluations": [
+    {
+      "model": "configs/models/E05.json",
+      "settings": "configs/evaluation/robustness.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E05"
+    }
+  ]
+}

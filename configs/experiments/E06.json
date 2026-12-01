@@ -1,0 +1,11 @@
+{
+  "training": "configs/training/E06.json",
+  "evaluations": [
+    {
+      "model": "configs/models/E06.json",
+      "settings": "configs/evaluation/clean.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E06"
+    }
+  ]
+}

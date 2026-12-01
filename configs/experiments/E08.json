@@ -1,0 +1,46 @@
+{
+  "evaluations": [
+    {
+      "model": "configs/models/whisper.json",
+      "settings": "configs/evaluation/efficiency.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E08-whisper-b1",
+      "batch_size": 1
+    },
+    {
+      "model": "configs/models/whisper.json",
+      "settings": "configs/evaluation/efficiency.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E08-whisper-b4",
+      "batch_size": 4
+    },
+    {
+      "model": "configs/models/phowhisper.json",
+      "settings": "configs/evaluation/efficiency.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E08-phowhisper-b1",
+      "batch_size": 1
+    },
+    {
+      "model": "configs/models/phowhisper.json",
+      "settings": "configs/evaluation/efficiency.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E08-phowhisper-b4",
+      "batch_size": 4
+    },
+    {
+      "model": "configs/models/parakeet.json",
+      "settings": "configs/evaluation/efficiency.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E08-parakeet-b1",
+      "batch_size": 1
+    },
+    {
+      "model": "configs/models/parakeet.json",
+      "settings": "configs/evaluation/efficiency.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E08-parakeet-b4",
+      "batch_size": 4
+    }
+  ]
+}

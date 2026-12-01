@@ -1,0 +1,34 @@
+{
+  "evaluations": [
+    {
+      "model": "configs/models/whisper.json",
+      "settings": "configs/evaluation/robustness.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E07-whisper"
+    },
+    {
+      "model": "configs/models/phowhisper.json",
+      "settings": "configs/evaluation/robustness.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E07-phowhisper"
+    },
+    {
+      "model": "configs/models/parakeet.json",
+      "settings": "configs/evaluation/robustness.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E07-parakeet"
+    },
+    {
+      "model": "configs/models/E04.json",
+      "settings": "configs/evaluation/robustness.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E07-E04"
+    },
+    {
+      "model": "configs/models/E05.json",
+      "settings": "configs/evaluation/robustness.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E07-E05"
+    }
+  ]
+}

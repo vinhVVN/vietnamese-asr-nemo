@@ -1,0 +1,10 @@
+{
+  "evaluations": [
+    {
+      "model": "configs/models/whisper.json",
+      "settings": "configs/evaluation/clean.json",
+      "manifest": "data/prepared/test.jsonl",
+      "output": "results/E01"
+    }
+  ]
+}
